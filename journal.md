@@ -65,6 +65,7 @@ Finally, I created a GND pour on the back layer of my PCB.
 ![](https://fabricate.hackclub-assets.com/94fe71a14db2a8a9ffddb46e0c74512b8e89b24088a5d7a038323cb9fdf6f4ac/image-png/Screenshot%202026-12-24%20at%206.06.01%E2%80%AFPM.png)
 ![](https://fabricate.hackclub-assets.com/a3c5e239f3345b67cba2564beb5981c2e6798ba3f74afaf49b86a7c9d09ea48c/image-png/Screenshot%202026-12-24%20at%206.06.28%E2%80%AFPM.png)
 After finals, I've finally had time to work on this project again. Today, to prepare to create my keyboard case, I've added keycaps to the footprints in KiCad. I also rounded the corners to 3mm in edge.cuts. I've also added a small amount of silkscreen art. I'll eventually add more after making my case.
+Credit for the keycaps: https://github.com/hineybush/CherryMX
 
 **Total time spent: 30m**
 
