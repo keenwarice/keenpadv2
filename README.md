@@ -1,6 +1,7 @@
 # keenpadv2
 KeenPad V2 is a full-sized 75% keyboard running on an Orpheus Pico, made for Hack Club Fabricate. It features 5 configurable macro keys, 2 rotary dials, a 0.91" OLED screen, hot-swappable keys, and a complete function row. It uses a key matrix similar to my KeenPad V1 macropad (https://github.com/keenwarice/hackpad/tree/main/hackpads/KeenpadV1).
-You can see my progress in making this keyboard at [my journal](journal.md).
+You can see my progress in making this keyboard at [my journal](journal.md). \n
+I made this project to expand my knowledge of KMK and making PCBs, and to replace my current keyboard (which is falling apart).
 
 # Layout:
 ![keyboard layout](pictures/layout.png)
