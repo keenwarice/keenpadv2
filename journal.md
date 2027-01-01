@@ -1,7 +1,7 @@
 ---
 title: "KeenPad V2"
 github: "https://github.com/keenwarice/keenpadv2"
-description: "KeenPad V2 is a full-sized 75% keyboard running on an orpheus pico. It features 5 configurable macro keys, 2 rotary dials, a 0.91" OLED screen, hot-swappable keys, and a complete function row. It uses a key matrix similar to my KeenPad V1 macropad (https://github.com/keenwarice/hackpad/tree/main/hackpads/KeenpadV1)."
+description: "KeenPad V2 is a full-sized 75% keyboard running on an orpheus pico. It features 5 configurable macro keys, 2 rotary dials, a 0.91\" OLED screen, hot-swappable keys, and a complete function row. It uses a key matrix similar to my KeenPad V1 macropad (https://github.com/keenwarice/hackpad/tree/main/hackpads/KeenpadV1)."
 created_at: "2026-11-30"
 total_time: "11h 42m"
 ---
