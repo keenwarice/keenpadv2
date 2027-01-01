@@ -12,10 +12,4 @@ HITIME XVX Black Clear Keycaps,Amazon,"Cool set of transparent, matte keycaps. O
 M2 x 10mm screws,Walmart,Holds the PCB in place,1,$6.65,I already own these.,https://www.walmart.com/ip/Uxcell-M2-x-10mm-Flat-Countersunk-Head-Machine-Screws-304-Stainless-Steel-Full-Thread-Phillips-Drive-Cross-Screw-Furniture-Connection-Electrical-Appl/17524473330
 3D printed Case & encoder parts,n/a,"Case, Rotary encoder caps",1,$3.54,approximated price based on orcaslicer's estimate at $12/kg,see /cad folder
 SHIPPING,all of the above,"Shipping for JLCPCB, adafruit, buydisplay, DIVINIKEY, Chosfox, Keeb.io, Amazon, and Walmart.",n/a,$102.40,"JLCPCB: $55.73, adafruit: $7.70 (bundled), buydisplay: $7.86, DIVINIKEY: $9.07, Chosfox: $7.50, Keeb.io: $8.55, Amazon: $5.99, Walmart: Free",
-Total,all of the above,"Total price (not for me, since i will buy less of these)",n/a,$219.90,"quite expensive when you include shipping, but i will buy some of it myself, to let it fit inside of the grant.",
-,,,,,,
-"Because I already own some of these components, I have a different total price:",,,,,,
-Price of parts,"JLCPCB, Chosfox, Keeb.io","Adjusted for parts i already own or plan to self fund, not including shipping.",8,$44.58,"Saved: Pico: -$5, OLED -$2.80, 1EC11 -$1.99, Keycaps -$15.99, M2 screws -$6.65, filament -$3.54, Female headers -$1.25, Switches -$20.70, Stabilizers -$15.00",
-Shipping,"JLCPCB, Chosfox, Keeb.io",Further adjusted,,$71.78,"Saved: BuyDisplay -$7.86, Amazon -$5.99, Adafruit -$7.70, Divinikey -$9.07",
-My total:,,,,$116.36,I pay $60.76 out of pocket.,
-,,,,bom,,
+Total including shipping,all of the above,"Full build cost for reproduction (includes parts I already own or self funding)",n/a,$219.90,"My actual grant total is $116.36 ($44.58 parts + $71.78 shipping for JLCPCB, Chosfox, and Keeb.io). I am paying $60.76 out of pocket for switches, stabilizers, Divinikey shipping, and keycaps, and I already own the Pico, OLED, 1x rotary encoder, M2 screws, and filament.",
