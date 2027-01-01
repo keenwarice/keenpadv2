@@ -1,0 +1,21 @@
+Product,Vendor,Desc.,Quantity,Price,Notes,Links
+Keyboard PCB,JLCPCB,The PCB of the keyboard,5 (minimum allowed),$30.60,$30.60 PCB + $55.73 shipping+taxes+customs (listed in the row below),"see /gerbers, https://jlcpcb.com"
+Raspberry Pi Pico,adafruit,The MCU for the keyboard,1,$5,"I already own an orpheus pico, which I will be using instead of purchasing a pico.",https://www.adafruit.com/product/4864
+"OLED, 0.91""",buydisplay,"0.91"" 128×32 I2C OLED Display, SSD1306",1,$2.80,"I already own this type of screen. Shipping may add to the price, if you decide to use this vendor",https://www.buydisplay.com/i2c-white-0-91-inch-oled-display-module-128x32-arduino-raspberry-pi
+Raspberry pi female pin headers,adafruit,"2x20 pins, for rpi pico. Optional",1,$1.25,"This is to be able to take out/swap out the MCU to fix soldering, or if I accidentally fry one. Technically optional, unfortunately skipping for my own build since it is too expensive.",https://www.adafruit.com/product/5585
+Gateron KS-3 Milky Yellow Pro Linear Switches,DIVINIKEY,Keyboard Keys,5,$20.70,"I will self fund these, as its too expensive to fit in my grant. Keyboard switches, the same sent to us in Hackpad 1. 5 packs of the 18 set (90 keys)",https://divinikey.com/products/gateron-ks-3-milky-yellow-pro-linear-switches
+Kailh MX Hot Swap Sockets,Chosfox,Hot Swap Sockets for the keyboard switches,1,$9,"1x pack of 100. Unfortunately, Divinikey was sold out so I can't bundle them with the keys.",https://chosfox.com/products/kailh-hot-swap-sockets?variant=42404665524418
+1N4148 Diodes,Keeb.io,silicon switching signal diode,1,$2.99,"100 pack, through-hole",https://keeb.io/products/1n4148-diodes
+Rotary Encoder - EC11,Keeb.io,Rotary encoder for dial functions and can be used as a button,2,$3.98,"Dial & Button function. I already own 1, so I will only order 1.",https://keeb.io/products/rotary-encoder-ec11
+Typeplus x YIKB Screw-in Stabilizers,DIVINIKEY,Stablizers for large keys like the spacebar.,1,$15,"I will self fund these, as its too expensive to fit in my grant. Bundled with the keyboard switches to save on shipping.",https://divinikey.com/products/typeplus-x-yikb-screw-in-stabilizers
+HITIME XVX Black Clear Keycaps,Amazon,"Cool set of transparent, matte keycaps. Optional",1,$15.99,I will self fund these and buy them myself. I have amazon prime for free shipping.,https://a.co/d/0fiYOgdN
+M2 x 10mm screws,Walmart,Holds the PCB in place,1,$6.65,I already own these.,https://www.walmart.com/ip/Uxcell-M2-x-10mm-Flat-Countersunk-Head-Machine-Screws-304-Stainless-Steel-Full-Thread-Phillips-Drive-Cross-Screw-Furniture-Connection-Electrical-Appl/17524473330
+3D printed Case & encoder parts,n/a,"Case, Rotary encoder caps",1,$3.54,approximated price based on orcaslicer's estimate at $12/kg,see /cad folder
+SHIPPING,all of the above,"Shipping for JLCPCB, adafruit, buydisplay, DIVINIKEY, Chosfox, Keeb.io, Amazon, and Walmart.",n/a,$102.40,"JLCPCB: $55.73, adafruit: $7.70 (bundled), buydisplay: $7.86, DIVINIKEY: $9.07, Chosfox: $7.50, Keeb.io: $8.55, Amazon: $5.99, Walmart: Free",
+Total,all of the above,"Total price (not for me, since i will buy less of these)",n/a,$219.90,"quite expensive when you include shipping, but i will buy some of it myself, to let it fit inside of the grant.",
+,,,,,,
+"Because I already own some of these components, I have a different total price:",,,,,,
+Price of parts,"JLCPCB, Chosfox, Keeb.io","Adjusted for parts i already own or plan to self fund, not including shipping.",8,$44.58,"Saved: Pico: -$5, OLED -$2.80, 1EC11 -$1.99, Keycaps -$15.99, M2 screws -$6.65, filament -$3.54, Female headers -$1.25, Switches -$20.70, Stabilizers -$15.00",
+Shipping,"JLCPCB, Chosfox, Keeb.io",Further adjusted,,$71.78,"Saved: BuyDisplay -$7.86, Amazon -$5.99, Adafruit -$7.70, Divinikey -$9.07",
+My total:,,,,$116.36,I pay $60.76 out of pocket.,
+,,,,bom,,

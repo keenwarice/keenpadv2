@@ -1,0 +1,220 @@
+(footprint "SW_Hotswap_Kailh_MX_2.25u"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Kailh CPG151101S11 MX hot-swap socket footprint, 2.25u (42.86x19.05mm) with PCB-mount stabilizer holes")
+	(tags "Kailh MX hotswap CPG151101S11 2.25u")
+	(property "Reference" "REF**"
+		(at 0 -8.255 0)
+		(layer "F.SilkS")
+		(uuid "b38f3539-a5e7-4c55-8782-be652e6aa1a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Hotswap_Kailh_MX_2.25u"
+		(at 0 8.255 0)
+		(layer "F.Fab")
+		(uuid "17514535-342e-4033-955a-9fb47a5c4846")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcc39440-7b47-4326-aa9a-48bb46681100")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2b9f5fd-f1eb-40cf-a1e8-24980a148e0d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -7 -7)
+		(end 7 7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5098f427-0989-471b-a3bf-cb5626c8955f")
+	)
+	(fp_rect
+		(start -21.431 -9.525)
+		(end 21.431 9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "3ee63032-62ee-4bc6-a941-ec4d30f7384c")
+	)
+	(fp_rect
+		(start -21.431 -9.525)
+		(end 21.431 9.525)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "23adbfa4-c8d4-4a48-ad59-cfa7a662d288")
+	)
+	(fp_rect
+		(start -7 -7)
+		(end 7 7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "284ea492-35d3-47f6-8c9f-fca7519d33c0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "5bf056c6-c920-4269-b92b-eca73a238cb6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -11.938 -6.985)
+		(size 3.988 3.988)
+		(drill 3.988)
+		(layers "*.Cu" "*.Mask")
+		(uuid "aaa00cfa-9d43-4478-a0a1-860acee0fdca")
+	)
+	(pad "" np_thru_hole circle
+		(at -11.938 8.255)
+		(size 3.048 3.048)
+		(drill 3.048)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ea4333b1-6636-4b39-90b8-737b694556d3")
+	)
+	(pad "" np_thru_hole circle
+		(at -5.08 0)
+		(size 1.7 1.7)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0fd55c90-6a93-48f1-9e6a-6a7977af1eb0")
+	)
+	(pad "" np_thru_hole circle
+		(at -3.81 -2.54)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "fd28fa3b-9d99-47aa-b4cd-dad80ecf1da5")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3e225407-b067-4d4e-af3c-d8a1566fd978")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.54 -5.08)
+		(size 3 3)
+		(drill 3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "8156757a-431b-4eba-b72f-04a574277e0e")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.08 0)
+		(size 1.7 1.7)
+		(drill 1.7)
+		(layers "*.Cu" "*.Mask")
+		(uuid "45c4ca99-d29a-4c65-872b-7892f75ed635")
+	)
+	(pad "" np_thru_hole circle
+		(at 11.938 -6.985)
+		(size 3.988 3.988)
+		(drill 3.988)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1b85a446-5f72-44dc-ba3e-acc66e831796")
+	)
+	(pad "" np_thru_hole circle
+		(at 11.938 8.255)
+		(size 3.048 3.048)
+		(drill 3.048)
+		(layers "*.Cu" "*.Mask")
+		(uuid "fdd69d6e-6dfe-464e-9ffb-07e80b3390ce")
+	)
+	(pad "1" smd rect
+		(at -7.085 -2.54)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(uuid "7c40bfd4-c7a8-400e-a09b-dfeb45f12228")
+	)
+	(pad "2" smd rect
+		(at 5.815 -5.08)
+		(size 2.55 2.5)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(uuid "b22ec6e3-c4fc-4ec8-bd77-d3d17db9596e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/SW_Cherry_MX_PCB.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/3dmodels/Kailh_CPG151101S11_Hotswap.step"
+		(offset
+			(xyz -6.1 0.89 -3.45)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/3dmodels/r3_225.STEP"
+		(offset
+			(xyz -20.85 -9.05 11)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

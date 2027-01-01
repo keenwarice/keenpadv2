@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Kailh_MX_Hotswap")(type "KiCad")(uri "${KIPRJMOD}/Kailh_MX_Hotswap.pretty")(options "")(descr ""))
+)
